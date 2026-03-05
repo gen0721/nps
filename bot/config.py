@@ -1,0 +1,2 @@
+BOT_TOKEN = "8738959245:AAH3X4ZeD33C_35uEN21QNuhY2jc8qB36as"
+WEBAPP_URL = "https://your-miniapp-url"
